@@ -1,4 +1,4 @@
-module filestore
+module github.com/kevin-doerksen/filestore
 
 go 1.26.1
 
